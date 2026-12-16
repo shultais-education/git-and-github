@@ -10,3 +10,4 @@
 4. Антонина Васильева (https://stepik.org/users/574936400/profile)
 5. Роман Юрченко (https://stepik.org/users/181046132/profile)
 6. Daria Abroskina (https://stepik.org/users/49247445/profile)
+7. Игорь Симановский (https://stepik.org/users/621434466/profile)
